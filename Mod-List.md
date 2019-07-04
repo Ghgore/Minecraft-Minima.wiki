@@ -39,7 +39,7 @@
 * Not Enough Items - https://www.curseforge.com/minecraft/mc-mods/notenoughitems
 * OpenComputers - https://www.curseforge.com/minecraft/mc-mods/opencomputers
 * Pam's Cookables - https://www.curseforge.com/minecraft/mc-mods/pams-cookables
-* Pam's HarvestCraft - https://www.curseforge.com/minecraft/mc-mods/pams-harvestcraft
+* Pam's HarvestCraft (Pamela Collins (MatrexsVigil) and Rhodox of the Painterly Pack) - https://www.curseforge.com/minecraft/mc-mods/pams-harvestcraft
 * Quark - https://www.curseforge.com/minecraft/mc-mods/quark
 * Quark Oddities - https://www.curseforge.com/minecraft/mc-mods/quark-oddities
 * Refined Relocation - https://www.curseforge.com/minecraft/mc-mods/refined-relocation
