@@ -23,7 +23,7 @@
 * Immersive Cables - https://www.curseforge.com/minecraft/mc-mods/immersive-cables
 * Immersive Engineering - https://www.curseforge.com/minecraft/mc-mods/immersive-engineering
 * Immersive Petroleum - https://www.curseforge.com/minecraft/mc-mods/immersive-petroleum
-* Inventory Pets - https://www.curseforge.com/minecraft/mc-mods/inventory-pets
+* Inventory Pets (by Purplicious_Cow) - https://www.curseforge.com/minecraft/mc-mods/inventory-pets and https://www.minecraftforum.net/forums/mapping-and-modding-java-edition/minecraft-mods/2402467-inventory-pets-animated-creatures-that-live-in
 * Iron Backpacks - https://www.curseforge.com/minecraft/mc-mods/iron-backpacks
 * JEHC - https://www.curseforge.com/minecraft/mc-mods/just-enough-harvestcraft
 * JEI Integration - https://www.curseforge.com/minecraft/mc-mods/jei-integration
