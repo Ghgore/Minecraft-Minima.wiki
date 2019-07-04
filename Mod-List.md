@@ -27,7 +27,6 @@
 * Iron Backpacks - https://www.curseforge.com/minecraft/mc-mods/iron-backpacks
 * JEHC - https://www.curseforge.com/minecraft/mc-mods/just-enough-harvestcraft
 * JEI Integration - https://www.curseforge.com/minecraft/mc-mods/jei-integration
-* JourneyMap - https://www.curseforge.com/minecraft/mc-mods/journeymap
 * Just Enough Items - https://www.curseforge.com/minecraft/mc-mods/jei
 * Just Enough Petroleum - https://www.curseforge.com/minecraft/mc-mods/just-enough-petroleum
 * Just Enough Resources - https://www.curseforge.com/minecraft/mc-mods/just-enough-resources-jer
@@ -51,3 +50,7 @@
 * Tinkers' Construct OpenComputers Driver - https://www.curseforge.com/minecraft/mc-mods/opencomputers-drivers-for-tinkers-construct
 * Tinkers' Construct - https://www.curseforge.com/minecraft/mc-mods/tinkers-construct
 * Tumbleweed - https://www.curseforge.com/minecraft/mc-mods/tumbleweed
+
+## Optional Mods (must be downloaded separably, but I'd highly recommend that you do so)
+* JourneyMap - https://www.curseforge.com/minecraft/mc-mods/journeymap
+* OptiFine 1.12.2 HD U E3 - https://optifine.net/downloads
