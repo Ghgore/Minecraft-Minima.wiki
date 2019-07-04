@@ -17,7 +17,7 @@
 * Dynamic Trees - https://www.curseforge.com/minecraft/mc-mods/dynamictrees
 * Dynamic Trees BOP - https://www.curseforge.com/minecraft/mc-mods/dtbop
 * Dynamic Trees PHC - https://www.curseforge.com/minecraft/mc-mods/dtphc
-* Engineer's Doors - https://www.curseforge.com/minecraft/mc-mods/engineers-doors
+* Engineer's Doors (By nihiltres) - https://www.curseforge.com/minecraft/mc-mods/engineers-doors
 * Exotic Birds - https://www.curseforge.com/minecraft/mc-mods/exotic-birds
 * Familiar Fauna - https://www.curseforge.com/minecraft/mc-mods/familiar-fauna
 * Immersive Cables - https://www.curseforge.com/minecraft/mc-mods/immersive-cables
